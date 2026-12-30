@@ -6,7 +6,7 @@
 -->
 
 <p align="center">
-  <img src="./assets/n8n-dsc-banner.svg" alt="N8N Data Science Community — Building the Data Science Connection. while True: learn(); build(); ship()" width="100%" />
+  <img src="./assets/n8n-dsc-hero.svg" alt="N8N Data Science Community — Building the Data Science Connection. while True: learn(); build(); ship()" width="100%" />
 </p>
 
 <p align="center">
