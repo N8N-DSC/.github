@@ -17,11 +17,11 @@
 <p align="center"><code>while True: learn(); build(); ship()</code> &nbsp;&middot;&nbsp; <strong>PROJECT: UNBOUND</strong> &nbsp;&middot;&nbsp; <em>Build beyond the obvious.</em></p>
 
 <p align="center">
+  <a href="https://n8n-ds-community.netlify.app/"><img src="./assets/btn-community.svg" alt="Community Site" height="38" /></a>
+  &nbsp;
   <a href="https://n8n-dsc.github.io/"><img src="./assets/btn-homepage.svg" alt="Open Interactive Site" height="38" /></a>
   &nbsp;
   <a href="https://project-unbound.project-unbound.workers.dev"><img src="./assets/btn-unbound.svg" alt="PROJECT: UNBOUND" height="38" /></a>
-  &nbsp;
-  <a href="https://n8n-ds-community.netlify.app/"><img src="./assets/btn-community.svg" alt="Community Site" height="38" /></a>
   &nbsp;
   <a href="https://discord.gg/NW2QXjyNxG"><img src="./assets/btn-discord.svg" alt="Discord" height="38" /></a>
   &nbsp;
@@ -265,6 +265,8 @@ Code is shared under **MIT** with **DCO v1.1** (`git commit -s`). **Students ret
 | All 6 tracks, Discord channels, reading circles &amp; mentorship free forever. UNBOUND uses **MIT + DCO v1.1**. | Verified collaborator listings, co-signed certificates, zero commercial cash handling &amp; 14-day prize payout mandate. | Students retain ownership of their projects; N8N-DSC stewards UNBOUND &amp; credits. Official mascot: **Lemni (レムニ)**. |
 
 <p align="center">
+  <a href="https://n8n-ds-community.netlify.app/"><img src="./assets/btn-community.svg" alt="Website" height="38" /></a>
+  &nbsp;
   <a href="https://n8n-dsc.github.io/"><img src="./assets/btn-homepage.svg" alt="Interactive Site" height="38" /></a>
   &nbsp;
   <a href="https://project-unbound.project-unbound.workers.dev"><img src="./assets/btn-unbound.svg" alt="Open UNBOUND" height="38" /></a>
@@ -272,8 +274,6 @@ Code is shared under **MIT** with **DCO v1.1** (`git commit -s`). **Students ret
   <a href="https://discord.gg/NW2QXjyNxG"><img src="./assets/btn-discord.svg" alt="Discord" height="38" /></a>
   &nbsp;
   <a href="https://chat.whatsapp.com/GlGUvWkkpOTK9yOnEpzxIM"><img src="./assets/btn-whatsapp.svg" alt="WhatsApp" height="38" /></a>
-  &nbsp;
-  <a href="https://n8n-ds-community.netlify.app/"><img src="./assets/btn-community.svg" alt="Website" height="38" /></a>
   &nbsp;
   <a href="mailto:n8ndatasciencecommunityevents@gmail.com"><img src="./assets/btn-email.svg" alt="Email Us" height="38" /></a>
 </p>
