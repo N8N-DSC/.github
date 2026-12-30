@@ -17,6 +17,8 @@
 <p align="center"><code>while True: learn(); build(); ship()</code> &nbsp;&middot;&nbsp; <strong>PROJECT: UNBOUND</strong> &nbsp;&middot;&nbsp; <em>Build beyond the obvious.</em></p>
 
 <p align="center">
+  <a href="https://n8n-dsc.github.io/"><strong>&#10024; Open Interactive Homepage (n8n-dsc.github.io) &rarr;</strong></a>
+  &nbsp;&middot;&nbsp;
   <a href="https://project-unbound.project-unbound.workers.dev"><strong>Open PROJECT: UNBOUND</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://n8n-ds-community.netlify.app/"><strong>Community Site &#8599;</strong></a>
@@ -261,6 +263,8 @@ Code is shared under **MIT** with **DCO v1.1** (`git commit -s`). **Students ret
 | All 6 tracks, Discord channels, reading circles &amp; mentorship free forever. UNBOUND uses **MIT + DCO v1.1**. | Verified collaborator listings, co-signed certificates, zero commercial cash handling &amp; 14-day prize payout mandate. | Students retain ownership of their projects; N8N-DSC stewards UNBOUND &amp; credits. Official mascot: **Lemni (レムニ)**. |
 
 <p align="center">
+  <a href="https://n8n-dsc.github.io/"><strong>Interactive Homepage &rarr;</strong></a>
+  &nbsp;&middot;&nbsp;
   <a href="https://project-unbound.project-unbound.workers.dev"><strong>Open UNBOUND &rarr;</strong></a>
   &nbsp;&middot;&nbsp;
   <a href="https://discord.gg/NW2QXjyNxG"><strong>Discord &#8599;</strong></a>
