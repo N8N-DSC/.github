@@ -15,26 +15,21 @@
   </rect>
   <rect x="2" y="2" width="1196" height="180" rx="22" fill="url(#darkDots)" />
 
-  <!-- Sweeping mint sheen -->
   <rect x="-260" y="2" width="260" height="180" fill="url(#darkSheen)">
     <animate attributeName="x" values="-260;1260" dur="6.2s" repeatCount="indefinite" />
   </rect>
 
-  <!-- Eyebrow -->
   <circle cx="58" cy="48" r="4.5" fill="#22c55e">
     <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite" />
   </circle>
   <text x="72" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#70ebc0" letter-spacing="1.2">OPEN CALL FOR STUDENT BUILDERS</text>
 
-  <!-- Bold Headline -->
   <text x="52" y="102" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="31" font-weight="700" fill="#fefefe" letter-spacing="-0.6">Think you have an exceptional project? <tspan fill="#70ebc0">Showcase it to us.</tspan></text>
 
-  <!-- Description -->
   <text x="52" y="138" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="15.5" fill="#d4d4d8">Selected projects get <tspan fill="#fefefe" font-weight="700">listed on our official site under Projects</tspan> and receive a <tspan fill="#fefefe" font-weight="700">shoutout in its upcoming release.</tspan></text>
 
-  <!-- Right CTA pill -->
   <g transform="translate(946 66)">
     <rect width="202" height="50" rx="25" fill="#fefefe" />
-    <text x="101" y="30" text-anchor="middle" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#080808">Showcase Now &rarr;</text>
+    <text x="101" y="30" text-anchor="middle" font-family="Inter, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#080808">Showcase Now →</text>
   </g>
 </svg>

@@ -17,19 +17,19 @@
 <p align="center"><code>while True: learn(); build(); ship()</code> &nbsp;&middot;&nbsp; <strong>PROJECT: UNBOUND</strong> &nbsp;&middot;&nbsp; <em>Build beyond the obvious.</em></p>
 
 <p align="center">
-  <a href="https://n8n-dsc.github.io/"><strong>&#10024; Open Interactive Homepage (n8n-dsc.github.io) &rarr;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://project-unbound.project-unbound.workers.dev"><strong>Open PROJECT: UNBOUND</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://n8n-ds-community.netlify.app/"><strong>Community Site &#8599;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://discord.gg/NW2QXjyNxG"><strong>Discord &#8599;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://chat.whatsapp.com/GlGUvWkkpOTK9yOnEpzxIM"><strong>WhatsApp &#8599;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="#-showcase-your-project"><strong>Showcase Your Project</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/N8N-DSC/project-unbound"><strong>Main Repository</strong></a>
+  <a href="https://n8n-dsc.github.io/"><img src="./assets/btn-homepage.svg" alt="Open Interactive Site" height="38" /></a>
+  &nbsp;
+  <a href="https://project-unbound.project-unbound.workers.dev"><img src="./assets/btn-unbound.svg" alt="PROJECT: UNBOUND" height="38" /></a>
+  &nbsp;
+  <a href="https://n8n-ds-community.netlify.app/"><img src="./assets/btn-community.svg" alt="Community Site" height="38" /></a>
+  &nbsp;
+  <a href="https://discord.gg/NW2QXjyNxG"><img src="./assets/btn-discord.svg" alt="Discord" height="38" /></a>
+  &nbsp;
+  <a href="https://chat.whatsapp.com/GlGUvWkkpOTK9yOnEpzxIM"><img src="./assets/btn-whatsapp.svg" alt="WhatsApp" height="38" /></a>
+  &nbsp;
+  <a href="#-showcase-your-project"><img src="./assets/btn-showcase.svg" alt="Showcase Project" height="38" /></a>
+  &nbsp;
+  <a href="https://github.com/N8N-DSC/project-unbound"><img src="./assets/btn-repo.svg" alt="Main Repository" height="38" /></a>
 </p>
 
 <p align="center">
@@ -83,7 +83,9 @@ Most student projects die inside lonely folders or repeat the same tutorial apps
   <img src="./assets/unbound-idea-flow.svg" alt="PROJECT: UNBOUND core idea flow: Solve Real Problems, Open to Every Skill, One Transparent Home, Your Work Your Credit" width="100%" />
 </p>
 
-### **[EXPLORE PROJECT: UNBOUND &rarr;](https://project-unbound.project-unbound.workers.dev)**
+<p align="center">
+  <a href="https://project-unbound.project-unbound.workers.dev"><img src="./assets/btn-unbound.svg" alt="Explore PROJECT: UNBOUND" height="40" /></a>
+</p>
 
 ---
 
@@ -98,7 +100,7 @@ Most student projects die inside lonely folders or repeat the same tutorial apps
 > ### **Think you have an exceptional project? Showcase it to us.**
 > Built something bold, useful, or original? Share it with **N8N-DSC** &mdash; **selected projects will be listed on our official site under `Projects` and earn a shoutout in its upcoming release.**
 >
-> **[Showcase on Discord &rarr;](https://discord.gg/NW2QXjyNxG)** &nbsp;&middot;&nbsp; **[Email Your Project &rarr;](mailto:n8ndatasciencecommunityevents@gmail.com?subject=Project%20Showcase%20Submission)** &nbsp;&middot;&nbsp; **[Official Website &#8599;](https://n8n-ds-community.netlify.app/)**
+> <a href="https://discord.gg/NW2QXjyNxG"><img src="./assets/btn-discord.svg" alt="Showcase on Discord" height="36" /></a> &nbsp; <a href="mailto:n8ndatasciencecommunityevents@gmail.com?subject=Project%20Showcase%20Submission"><img src="./assets/btn-email.svg" alt="Email Your Project" height="36" /></a> &nbsp; <a href="https://n8n-ds-community.netlify.app/"><img src="./assets/btn-community.svg" alt="Official Website" height="36" /></a>
 
 <p align="center">
   <img src="./assets/ecosystem-divider.svg" alt="" width="100%" />
@@ -263,17 +265,17 @@ Code is shared under **MIT** with **DCO v1.1** (`git commit -s`). **Students ret
 | All 6 tracks, Discord channels, reading circles &amp; mentorship free forever. UNBOUND uses **MIT + DCO v1.1**. | Verified collaborator listings, co-signed certificates, zero commercial cash handling &amp; 14-day prize payout mandate. | Students retain ownership of their projects; N8N-DSC stewards UNBOUND &amp; credits. Official mascot: **Lemni (レムニ)**. |
 
 <p align="center">
-  <a href="https://n8n-dsc.github.io/"><strong>Interactive Homepage &rarr;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://project-unbound.project-unbound.workers.dev"><strong>Open UNBOUND &rarr;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://discord.gg/NW2QXjyNxG"><strong>Discord &#8599;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://chat.whatsapp.com/GlGUvWkkpOTK9yOnEpzxIM"><strong>WhatsApp &#8599;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://n8n-ds-community.netlify.app/"><strong>Website &#8599;</strong></a>
-  &nbsp;&middot;&nbsp;
-  <a href="mailto:n8ndatasciencecommunityevents@gmail.com"><strong>Email</strong></a>
+  <a href="https://n8n-dsc.github.io/"><img src="./assets/btn-homepage.svg" alt="Interactive Site" height="38" /></a>
+  &nbsp;
+  <a href="https://project-unbound.project-unbound.workers.dev"><img src="./assets/btn-unbound.svg" alt="Open UNBOUND" height="38" /></a>
+  &nbsp;
+  <a href="https://discord.gg/NW2QXjyNxG"><img src="./assets/btn-discord.svg" alt="Discord" height="38" /></a>
+  &nbsp;
+  <a href="https://chat.whatsapp.com/GlGUvWkkpOTK9yOnEpzxIM"><img src="./assets/btn-whatsapp.svg" alt="WhatsApp" height="38" /></a>
+  &nbsp;
+  <a href="https://n8n-ds-community.netlify.app/"><img src="./assets/btn-community.svg" alt="Website" height="38" /></a>
+  &nbsp;
+  <a href="mailto:n8ndatasciencecommunityevents@gmail.com"><img src="./assets/btn-email.svg" alt="Email Us" height="38" /></a>
 </p>
 
 <p align="center"><sub><strong>Independent Community Notice:</strong> Independent student-led technical community. No affiliation, sponsorship, or association with n8n GmbH. &middot; N8N Data Science Community &copy; 2027</sub></p>
